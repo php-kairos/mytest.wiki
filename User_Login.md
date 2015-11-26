@@ -1,8 +1,4 @@
-Welcome to the mytest wiki!
-
-[Wiki writing reference](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
-
-# API 1
+# User Login
 
 ## Input parameters
 | Tables        | Are           | Cool  |
